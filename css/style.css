@@ -1,0 +1,226 @@
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  margin: 0;
+  color: #0f172a;
+  background: #f8fafc;
+  line-height: 1.8;
+}
+header {
+  background: #0f172a;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.brand img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+nav a:hover {
+  background: #fdb703;
+  color: #0f172a;
+}
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+section {
+  margin-bottom: 3rem;
+}
+h1, h2 {
+  color: #0f172a;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.hero {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)), url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 5rem 1rem;
+  border-radius: 16px;
+}
+.hero h1 {
+  color: #fff;
+  font-size: 2.6rem;
+  margin: 0.8rem 0 0 0;
+}
+.hero p {
+  margin: 0.5rem 0 1.5rem 0;
+}
+.badge {
+  display: inline-block;
+  background: #fdb703;
+  color: #0f172a;
+  padding: 0.2rem 1rem;
+  border-radius: 999px;
+  font-weight: bold;
+}
+.button {
+  display: inline-block;
+  background: #fdb703;
+  color: #0f172a;
+  padding: 0.7rem 1.8rem;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0.3rem;
+}
+.light {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.title {
+  text-align: center;
+}
+.title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #fdb703;
+  margin: 0.5rem auto 0 auto;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+.card {
+  flex: 1 1 280px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 0.8rem 1rem 0.3rem 1rem;
+}
+.price {
+  display: inline-block;
+  background: #fdb703;
+  color: #0f172a;
+  font-weight: bold;
+  padding: 0.1rem 0.9rem;
+  border-radius: 999px;
+  margin: 0 1rem 1rem 1rem;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+.row > * {
+  flex: 1 1 300px;
+}
+.row img {
+  border-radius: 14px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  padding: 1.5rem;
+  border-radius: 14px;
+  max-width: 500px;
+  margin: 1.5rem auto 0 auto;
+}
+.form input, .form select, .form textarea {
+  padding: 0.6rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+}
+.form button {
+  padding: 0.8rem;
+  background: #fdb703;
+  color: #0f172a;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: inherit;
+  margin-top: 0.5rem;
+}
+.form button:hover {
+  background: #e5a400;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  margin-top: 1rem;
+}
+th, td {
+  border: 1px solid #e2e8f0;
+  padding: 0.7rem;
+  text-align: right;
+}
+th {
+  background: #0f172a;
+  color: #fff;
+}
+footer {
+  background: #0f172a;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+footer p {
+  margin: 0;
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  .hero {
+    padding: 3rem 1rem;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  .row {
+    gap: 1rem;
+  }
+}
